@@ -1,0 +1,9 @@
+# 1.0 Uvod
+
+U sklopu izrade projekta iz kolegija Programsko inženjerstvo,ovaj projekt ima za cilj izradu aplikacije za pregled sadržaja tv serija.U ovome projektu se pokušava zadovoljiti želja korisnika za brz pristup informacijama o sadržaju unutar tv serija,kao i lagano dodavanje i moderiranje istih informacija.
+
+Kako je u timu samo jedna osoba,radi jednostavnosti održavanja aplikacija će se pridržavati pravila modularnosti.Aplikacija će biti razdijeljena na nekoliko cjelina.Administratorska cjelina,moderatorska cjelina i korisnička cjelina.U izradi određene tv serije surađuju glumci i producenti.Također tv serije imaju određen broj epizoda,kao što i svaka epizoda ima svoje trajanje.A svaka tv serija se može i svrstati u svoj žanr.Te sve informacije će biti temelj koji će se koristiti za izfradnju ukupne aplikacije.
+
+Ovaj projekt će biti odraditi kroz pojedine faze razvoja. Na početku je potrebno odrediti plan projekta te  definirati sve potrebne aktivnosti,  odabrati  tehnologiju  i  metodiku razvoja,odrediti ključne vremenske  trenutke razvoja našeg modula projekta,te za sve to definirati proračun koji će nam pobliže dati  vrijednost  našeg  projekta.  Nakon  toga  ćemo krenuti s izradom modela gdje ćemo korisničke zahtjeve preko UML dijagrama pretvoriti u modele koji će nam biti temelj izradu aplikacije. Na temelju ERA modela i izgenerirane baze tj. SQL skripte, dizajna aplikacije krenuti ćemo na izradu aplikacije, koja će biti u određenim dijelovima izrade testirana te detaljno dokumentirana u projektnoj dokumentaciji
+
+Nakon izvršenih ovih zadataka koji će omogućiti izradu same aplikacije i izrade ponude za klijenta,nadam se da ću uspješno obraniti projekt.
