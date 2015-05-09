@@ -7,3 +7,16 @@ Kako je u timu samo jedna osoba,radi jednostavnosti održavanja aplikacija će s
 Ovaj projekt će biti odraditi kroz pojedine faze razvoja. Na početku je potrebno odrediti plan projekta te  definirati sve potrebne aktivnosti,  odabrati  tehnologiju  i  metodiku razvoja,odrediti ključne vremenske  trenutke razvoja našeg modula projekta,te za sve to definirati proračun koji će nam pobliže dati  vrijednost  našeg  projekta.  Nakon  toga  ćemo krenuti s izradom modela gdje ćemo korisničke zahtjeve preko UML dijagrama pretvoriti u modele koji će nam biti temelj izradu aplikacije. Na temelju ERA modela i izgenerirane baze tj. SQL skripte, dizajna aplikacije krenuti ćemo na izradu aplikacije, koja će biti u određenim dijelovima izrade testirana te detaljno dokumentirana u projektnoj dokumentaciji
 
 Nakon izvršenih ovih zadataka koji će omogućiti izradu same aplikacije i izrade ponude za klijenta,nadam se da ću uspješno obraniti projekt.
+
+# 2.0 Izrada plana projekta
+
+Plan projekta moram napraviti kako bi definirao tehnologiju pomoću koje ćemo ostvariti konačno rješenje te
+metodike koje ćemo koristiti kod rješavanja problema. Također moram definirati i ključne
+točke projekta te podijeliti aktivnosti po fazama razvoja naše aplikacije, a to ću sve
+prikazati gantogramom kako bi mogli vidjeti slijed događaja kako će se odvijati u projektu.
+Na kraju, moram definirati proračun projekta kako bi utvrdio koliko će okvirno biti potrebno
+novčanih sredstava za ostvarenje projekta.
+
+## 2.1 Članovi tima
+
+Ovaj projekt će biti ostvaren solo radom. Sve uloge će preuzeti Mario Kamenjak
