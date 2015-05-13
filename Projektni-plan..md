@@ -6,20 +6,20 @@ Kako je u timu samo jedna osoba,radi jednostavnosti održavanja aplikacija će s
 
 Ovaj projekt će biti odraditi kroz pojedine faze razvoja. Na početku je potrebno odrediti plan projekta te  definirati sve potrebne aktivnosti,  odabrati  tehnologiju  i  metodiku razvoja,odrediti ključne vremenske  trenutke razvoja našeg modula projekta,te za sve to definirati proračun koji će nam pobliže dati  vrijednost  našeg  projekta.  Nakon  toga  ćemo krenuti s izradom modela gdje ćemo korisničke zahtjeve preko UML dijagrama pretvoriti u modele koji će nam biti temelj izradu aplikacije. Na temelju ERA modela i izgenerirane baze tj. SQL skripte, dizajna aplikacije krenuti ćemo na izradu aplikacije, koja će biti u određenim dijelovima izrade testirana te detaljno dokumentirana u projektnoj dokumentaciji
 
-Nakon izvršenih ovih zadataka koji će omogućiti izradu same aplikacije i izrade ponude za klijenta,nadam se da ću uspješno obraniti projekt.KOrisniku se mora omogućiti unošenje informacija o pogledanim epizodama,Međutim bitno je da korisnik to može učiniti samo sa serijama koje već jesu u bazi podataka.
-Ovaj pri+ojekt će se odijeliti na nekoliko modula:
--korisnički modul
--moderatorski modul
--administratorski modul
-Svaki modul će biti razvijan zasebno.Ali će se oni svi spajati na bazu podataka.Unutar baze podataka će presudnu ulogu imati ERA model jer će omogućiti spajanje modula u jednu  veću aplikaciju.
-
 # 2.0 Upoznavanje sa zahtjevima aplikacije
 
 Ovdje ćemo ukratko objasniti što se zahtijeva izradom aplikacije pod nazivom Tv serije. Kao što smo već u uvodnom dijelu naveli, aplikacija će sluţiti za dobavljanje informacija o tv emisijama. Ovaj proces se temelji na nekoliko informacija koje bi korisniku trebale biti dostupne te na učesnicima:
 - korisnik
 - administrator
 - moderator
+
 Svaka tv serija ima neke svoje informacije koje su javnosti dostupne.Naša aplikacija će podržavati evidenciju i prikaz tih informacija.
+Nakon izvršenih ovih zadataka koji će omogućiti izradu same aplikacije i izrade ponude za klijenta,nadam se da ću uspješno obraniti projekt.KOrisniku se mora omogućiti unošenje informacija o pogledanim epizodama,Međutim bitno je da korisnik to može učiniti samo sa serijama koje već jesu u bazi podataka.
+Ovaj pri+ojekt će se odijeliti na nekoliko modula:
+-korisnički modul
+-moderatorski modul
+-administratorski modul
+Svaki modul će biti razvijan zasebno.Ali će se oni svi spajati na bazu podataka.Unutar baze podataka će presudnu ulogu imati ERA model jer će omogućiti spajanje modula u jednu  veću aplikaciju.
 
 # 3.0 Izrada plana projekta
 
