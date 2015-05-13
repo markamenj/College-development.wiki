@@ -8,7 +8,15 @@ Ovaj projekt će biti odraditi kroz pojedine faze razvoja. Na početku je potreb
 
 Nakon izvršenih ovih zadataka koji će omogućiti izradu same aplikacije i izrade ponude za klijenta,nadam se da ću uspješno obraniti projekt.
 
-# 2.0 Izrada plana projekta
+# 2.0 Upoznavanje sa zahtjevima aplikacije
+
+Ovdje ćemo ukratko objasniti što se zahtijeva izradom aplikacije pod nazivom Tv serije. Kao što smo već u uvodnom dijelu naveli, aplikacija će sluţiti za dobavljanje informacija o tv emisijama. Ovaj proces se temelji na nekoliko informacija koje bi korisniku trebale biti dostupne te na učesnicima:
+- korisnik
+- administrator
+- moderator
+Svaka tv serija ima neke svoje informacije koje su javnosti dostupne.Naša aplikacija će podržavati evidenciju i prikaz tih informacija.
+
+# 3.0 Izrada plana projekta
 
 Plan projekta moram napraviti kako bi definirao tehnologiju pomoću koje ćemo ostvariti konačno rješenje te
 metodike koje ćemo koristiti kod rješavanja problema. Također moram definirati i ključne
@@ -17,6 +25,6 @@ prikazati gantogramom kako bi mogli vidjeti slijed događaja kako će se odvijat
 Na kraju, moram definirati proračun projekta kako bi utvrdio koliko će okvirno biti potrebno
 novčanih sredstava za ostvarenje projekta.
 
-## 2.1 Članovi tima
+## 3.1 Članovi tima
 
 Ovaj projekt će biti ostvaren solo radom. Sve uloge će preuzeti Mario Kamenjak
