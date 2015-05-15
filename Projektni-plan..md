@@ -15,11 +15,17 @@ Ovdje ćemo ukratko objasniti što se zahtijeva izradom aplikacije pod nazivom T
 
 Svaka tv serija ima neke svoje informacije koje su javnosti dostupne.Naša aplikacija će podržavati evidenciju i prikaz tih informacija.
 Nakon izvršenih ovih zadataka koji će omogućiti izradu same aplikacije i izrade ponude za klijenta,nadam se da ću uspješno obraniti projekt.KOrisniku se mora omogućiti unošenje informacija o pogledanim epizodama,Međutim bitno je da korisnik to može učiniti samo sa serijama koje već jesu u bazi podataka.
-Ovaj pri+ojekt će se odijeliti na nekoliko modula:
+
+Ovaj projekt će se odijeliti na nekoliko modula:
 -korisnički modul
 -moderatorski modul
 -administratorski modul
 Svaki modul će biti razvijan zasebno.Ali će se oni svi spajati na bazu podataka.Unutar baze podataka će presudnu ulogu imati ERA model jer će omogućiti spajanje modula u jednu  veću aplikaciju.
+
+## 2.1 korisnički zahtjevi
+Definiranjem korisničkih zahtjeva stvoriti ćemo temelj za izradu aplikacije. Ovaj projekt će korisničke zahtjeve koji dolaze iz poslovne domene najprije pokušati razumjeti u potpunosti da bi ih zatim mogao specificirati primjenom alata za modeliranje, u našem slučaju UML alata VisualParadigm koji će omogućiti osnovu za aplikaciju. Svaki modul aplikacije ima posebne zahtjeve.Ti zahtjevi su:
+-pregled serija i informacija o njima
+-dodavanje informacija o pregledanim serijama
 
 # 3.0 Izrada plana projekta
 
