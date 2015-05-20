@@ -53,3 +53,13 @@ dizajn ekrana.
 kraju dopuna finalne dokumentacije, koja se kontinuirano izraĎivala razvojem
 projekta.
 Radno vrijeme neću definirati budući da sam nezaposleni student.
+
+##3.4.Resursi
+Resursi koje ću koristiti za izradu programskog rješenja su jedno računalo. To računalo posjedujem od prije.Također moguće da će biti potreban server,ako aplikacija se nebude mogla spojiti na localhost kao server.Ako će server biti potreban pribaviti ću ga.
+
+##3.5 Metodika razvoja i odabir tehnologije
+Metodiku za razvoj aplikacije ću temeljiti na RUP 3 metodi, a sastoji se od dvije dimenzije. To su vremenska dimenzija u kojoj se prikazuje kako se proces odvija kroz vrijeme, te sadržajna dimenzija koja prikazuje podjelu zadataka prema vrsti zahtjeva koji se moraju ispuniti. U ovoj fazi izrade projekta u sklopu ovog kolegija u kojoj se trenutno nalazim je prva faza koja se odnosi na logičko oblikovanje. U ovom dijelu radim plan izrade projekta, dodjeljujemo uloge i aktivnosti u projektu. Drugi dio metodike razvoja je
+fizičko oblikovanje. Taj dio se odnosi na izvedbu programske potpore.
+Kod odabira tehnologije koju ćemo koristiti kako bi izradili projekt vodili smo se idejom da maksimalno iskoristimo ono što jesmo i što ćemo naučiti na vjeţbama, pa smo uglavnom odabrali ono što i učimo, a to je slijedeće:
+-MS Visual Studio  – primarni razlog za odabir ovog alata je isti kao i kod prethodnog. Fakultet je partner s Microsoftom i dostupan nam je besplatno. Koristit ćemo ga za razvoj programskog proizvoda.
+-MS SQL Server  – ovaj sustav za upravljanje bazama podataka će nam koristitiza kreiranje potrebnih baza podataka.
