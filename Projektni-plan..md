@@ -67,12 +67,12 @@ Kod odabira tehnologije koju ćemo koristiti kako bi izradili projekt vodili smo
 ##3.6. Ključne točke projekta
 Prva faza je planiranje projekta. Ovdje sedefinira metodika razvoja i odabire tehnologija te se rasporeĎuje posao na projektu među članovima projektnog tima. Nakon toga slijedi modeliranje. Modeliranje uključuje pregled i analizu poslovne domene te nakon toga modeliranje poslovne domene i baze podataka. Nakon modeliranja slijedi izrada aplikacije. Nakon što je aplikacija izrađena i testirana slijedi zadnja faza, obrana projekta. Ovdje prikazujemo svoj programski proizvod i nadam se da zadovoljava potrebne uvjete.
 
-##Projektni plan izraĎen u MS Project-u
+##3.7Projektni plan izrađen u MS Project-u
 Nakon što smo projektni plan za naš projekt definirali i objasnili te dogovorili sve važne detalje, termine i ključne točke našeg projekta, te se dogovorili kojim ćemo metodološkim pristupom rješavati naš programski zadatak, plan smo detaljno razradili u programu MS Project. Kako ovaj program omogućava kvalitetnu izradu i praćenje odvijanja samog projekta te u obliku raznih izvještaja omogućuje izradu proračuna i praćenje troškova, svoj smo plan izradili upravo u ovom alatu (kao što nam je preporučeno u sklopu izvoĎenja projekta na ovom kolegiju).
 Prvo smo odredili koje su ključne točke projekta (prema rokovima za predaju faza u sklopu kolegija) te odredili koje aktivnosti u tim vremenskim rokovima moţemo odraditi,pazeći pritom na krajnji rok isporuke našeg programskog rješenja. Popis aktivnosti i ključnih termina odredili smo ovako:
 
 Gantogramom ću prikazati kako će se odvijati sve aktivnosti životnog ciklusa projekta. Kao i u svakom projektu neke će aktivnosti slijediti iz prethodnih dok će se neke moći paralelno odvijati, a takav prikaz nam najbolje moţe prikazati gantogram koji smo izradili na temelju popisa aktivnosti i rokova definiranih u našem planu projekta te on izgleda ovako:
-###3.7.1. Proračun i budţet projekta
+###3.7.1. Proračun i budžet projekta
 Nakon određivanja svih rokova te podijele aktivnosti. Kada sam uspio vremenski odrediti trajanje projekta prema fazama imao sam temelj za izračun proračuna projekta. Budući da ćemo projekt izvršavati u fazama koje sam podijelio prema aktivnostima, svakoj aktivnosti sam odredio njezin trošak koji mi se činio najrealnijim. Kako radim cijeli projekt, od izrade samog plana, preko modeliranja, izrade aplikacije, njezinog testiranja i
 finalnog dovršavanja te izrade potpune dokumentacije došli smo do troška izrade.
 Nakon zaprimljenih korisničkih zahtjeva, te našeg pristanka na izradu programskog rješenja, u dogovoru s naručiteljem odlučeno je da konačan budžet projekta neće biti unaprijed definiran, nego smo dobili okvirni iznos oko kojeg smo se trebali složiti. Kao što znamo da se i inače događa s razvojem programskih rješenja, i nama je dana mala novčana sloboda do konačnog iznosa koji je naručitelj spreman platiti. Vođeni s tom spoznajom i tržišnim cijenama, te mojim znanjem i mogućnostima (tek sada učim razvijati programska rješenja) procijenio sam proračun projekta.
@@ -82,3 +82,10 @@ koje resurse koristio, te njih neću posebno naplatiti, jer sam njih posjedovao 
 sam projekt.
 Izvještaj dobiven MS-Projectom prema definiranim aktivnostima i troškovima za svaku
 aktivnost izgleda ovako:
+
+#4.0 Izrada modela aplikacije
+Ovdje će biti izrađen model aplikacije. Na temelju već otprije definiranih korisničkih zahtijeva, izraditi ću model poslovne domene tj. UML dijagrame (slučajeva korištenja, slijeda, aktivnosti), te ERA model i pripadnu SQL skriptu, nakon čega ću već imati i osnovu za dizajn prvih skica ekrana.
+
+##4.1.Dijagram slučajeva korištenja
+U dijagramu slučajeva korištenja, definirani sz smo svi slučajevi korištenja. Ovim dijagramom smo pokazali sve zahtjeve korisnika te kako su oni međusobno povezani i kako utječu jedni na druge. 
+Kao što smo već prije naveli korisničke zahtjeve, oni su vezani uz obavljanje korisničkih radnji radnji nad podacima o serijama. Funkcionalnosti koje slučajevi korištenja moraju imati su: pregled informacija i evidencija istih za opogledane serije.Evo kako sam to opisao u dijagramu:
