@@ -93,3 +93,11 @@ Kao što smo već prije naveli korisničke zahtjeve, oni su vezani uz obavljanje
 ##4.2.Dijagrami slijeda
 Ovdje sam iz dijagrama slučajeva korištenja definirao prema opisu tijeka događaja tj. opisima koje sam stvorio za slučajeve korištenja dijagrame slijeda za navedene slučajeve korištenja.
 U dijagramima sam detaljno opisao koje se poruke i radnje obavljaju između korisnika i sustava prilikom korisničkog zahtjeva za nekom funkcionalnošću danog sustava. U dijagramima koje ću sada navesti, slijedno se može pratiti kako se pojedine poruke izmjenjuju unutar sustava te kako se ispunjava korisnički zahtjev po koracima koji su ovim dijagramima detaljno objašnjeni.
+
+##4.3 Dijagrami aktivnosti
+Dijagramima aktivnosti ću prikazati kako će se odvijati aktivnosti vođene unutarnjomlogikom procesiranja. Ovim dijagramima se ne prikazuju detaljno sve aktivnosti unutar nekog procesa. Ovaj dijagram služi za prikazivanje stanja i prijelaza izmeĎu stanja, a ta stanja nazivamo aktivnostima, a svaki od tih prijelaza mora imati početak i završetak u nekom stanju, ne mogu se nalaziti u nekom stanju između.Mi ćemo prikazati dijagrame aktivnosti za slučajeve korištenja koje smo naveli u glavnom slučaju korištenja.U našem modelu imamo dijagrame aktivnosti za slučajeve korištenja koji su vaţni za našu aplikaciju odnosno za naš modul Računovodstva. Mi smo izdvojili dijagrame aktivnosti
+
+##4.4 Dijagram klasa
+Dijagram klasa prikazuje koncept u kojem se nalazi skup objekta slične strukture, ponašanja i veza, dok klasa označava opis skupa objekata koji dijele iste atribute, operacije odn. metode, veze i semantiku.
+U dijagramu klasa pokazat ćemo koje sve klase koristimo sa svim pripadnim atributima,
+metodama i vezama.
