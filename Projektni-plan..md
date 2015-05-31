@@ -101,3 +101,6 @@ Dijagramima aktivnosti ću prikazati kako će se odvijati aktivnosti vođene unu
 Dijagram klasa prikazuje koncept u kojem se nalazi skup objekta slične strukture, ponašanja i veza, dok klasa označava opis skupa objekata koji dijele iste atribute, operacije odn. metode, veze i semantiku.
 U dijagramu klasa pokazat ćemo koje sve klase koristimo sa svim pripadnim atributima,
 metodama i vezama.
+
+##4.5.ERA model
+ERA model je model podataka koji će se koristi u aplikaciji. Na temelju ERA modela izradit ću bazu podataka koju će koristiti aplikacija. Kako radim sam bilo je samo jedno rješenje ERA modela.
