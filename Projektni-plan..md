@@ -110,4 +110,4 @@ Ovdje ću opisati kako aplikacija radi te kako se ona koristi. Ovo su upute za k
 
 ##5.1 Korisnička dokumentacija
 Ovo su upute za korisnika te opisane forme aplikacije TV serije
-Za ulazak u željeni modul kao i u samu aplikaciju potrebno je pokrenuti aplikaciju. Korisnik se prijavljuje pomoću korisničkog imena i pripadajuće lozinke za svako korisničko ime. Forma za prijavu prikazana je na slici:
+Za ulazak u željeni modul kao i u samu aplikaciju potrebno je pokrenuti aplikaciju ppomoću njene ikone na desktopu.
