@@ -107,3 +107,7 @@ ERA model je model podataka koji će se koristi u aplikaciji. Na temelju ERA mod
 
 #5.0 Tehnička dokumentacija
 Ovdje ću opisati kako aplikacija radi te kako se ona koristi. Ovo su upute za korisnika i objašnjeni dijelovi aplikacije , kako radi i što sve sadrži, te funkcionalnosti koje podržava.
+
+##5.1 Korisnička dokumentacija
+Ovo su upute za korisnika te opisane forme aplikacije TV serije
+Za ulazak u željeni modul kao i u samu aplikaciju potrebno je pokrenuti aplikaciju. Korisnik se prijavljuje pomoću korisničkog imena i pripadajuće lozinke za svako korisničko ime. Forma za prijavu prikazana je na slici:
