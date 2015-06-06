@@ -95,7 +95,7 @@ Ovdje sam iz dijagrama slučajeva korištenja definirao prema opisu tijeka doga�
 U dijagramima sam detaljno opisao koje se poruke i radnje obavljaju između korisnika i sustava prilikom korisničkog zahtjeva za nekom funkcionalnošću danog sustava. U dijagramima koje ću sada navesti, slijedno se može pratiti kako se pojedine poruke izmjenjuju unutar sustava te kako se ispunjava korisnički zahtjev po koracima koji su ovim dijagramima detaljno objašnjeni.
 
 ##4.3 Dijagrami aktivnosti
-Dijagramima aktivnosti ću prikazati kako će se odvijati aktivnosti vođene unutarnjomlogikom procesiranja. Ovim dijagramima se ne prikazuju detaljno sve aktivnosti unutar nekog procesa. Ovaj dijagram služi za prikazivanje stanja i prijelaza izmeĎu stanja, a ta stanja nazivamo aktivnostima, a svaki od tih prijelaza mora imati početak i završetak u nekom stanju, ne mogu se nalaziti u nekom stanju između.Mi ćemo prikazati dijagrame aktivnosti za slučajeve korištenja koje smo naveli u glavnom slučaju korištenja.U našem modelu imamo dijagrame aktivnosti za slučajeve korištenja koji su vaţni za našu aplikaciju odnosno za naš modul Računovodstva. Mi smo izdvojili dijagrame aktivnosti
+Dijagramima aktivnosti ću prikazati kako će se odvijati aktivnosti vođene unutarnjomlogikom procesiranja. Ovim dijagramima se ne prikazuju detaljno sve aktivnosti unutar nekog procesa. Ovaj dijagram služi za prikazivanje stanja i prijelaza izmeĎu stanja, a ta stanja nazivamo aktivnostima, a svaki od tih prijelaza mora imati početak i završetak u nekom stanju, ne mogu se nalaziti u nekom stanju između.Mi ćemo prikazati dijagrame aktivnosti za slučajeve korištenja koje smo naveli u glavnom slučaju korištenja.U našem modelu imamo dijagrame aktivnosti za slučajeve korištenja koji su važni za našu aplikaciju. Mi smo izdvojili dijagrame aktivnosti
 
 ##4.4 Dijagram klasa
 Dijagram klasa prikazuje koncept u kojem se nalazi skup objekta slične strukture, ponašanja i veza, dok klasa označava opis skupa objekata koji dijele iste atribute, operacije odn. metode, veze i semantiku.
@@ -111,3 +111,8 @@ Ovdje ću opisati kako aplikacija radi te kako se ona koristi. Ovo su upute za k
 ##5.1 Korisnička dokumentacija
 Ovo su upute za korisnika te opisane forme aplikacije TV serije
 Za ulazak u željeni modul kao i u samu aplikaciju potrebno je pokrenuti aplikaciju ppomoću njene ikone na desktopu.
+
+#6.0 Literatura
+
+1. Vježbe i skripte sa predmeta Programsko inženjerstvo
+http://elf.foi.hr/course/view.php?id=156
