@@ -89,6 +89,7 @@ Ovdje će biti izrađen model aplikacije. Na temelju već otprije definiranih ko
 ##4.1.Dijagram slučajeva korištenja
 U dijagramu slučajeva korištenja, definirani sz smo svi slučajevi korištenja. Ovim dijagramom smo pokazali sve zahtjeve korisnika te kako su oni međusobno povezani i kako utječu jedni na druge. 
 Kao što smo već prije naveli korisničke zahtjeve, oni su vezani uz obavljanje korisničkih radnji radnji nad podacima o serijama. Funkcionalnosti koje slučajevi korištenja moraju imati su: pregled informacija i evidencija istih za opogledane serije.Evo kako sam to opisao u dijagramu:
+![Use case diagram](https://github.com/markamenj/College-development/blob/master/Diagrams/Korisnik.png)
 
 ##4.2.Dijagrami slijeda
 Ovdje sam iz dijagrama slučajeva korištenja definirao prema opisu tijeka događaja tj. opisima koje sam stvorio za slučajeve korištenja dijagrame slijeda za navedene slučajeve korištenja.
