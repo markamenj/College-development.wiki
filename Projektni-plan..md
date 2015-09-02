@@ -123,8 +123,11 @@ Dijagram klasa prikazuje koncept u kojem se nalazi skup objekta slične struktur
 U dijagramu klasa pokazat ćemo koje sve klase koristimo sa svim pripadnim atributima,
 metodama i vezama.
 
+
 ##4.5.ERA model
 ERA model je model podataka koji će se koristi u aplikaciji. Na temelju ERA modela izradit ću bazu podataka koju će koristiti aplikacija. Kako radim sam bilo je samo jedno rješenje ERA modela.
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Entity%20Relationship%20Diagram1.png)
 
 #5.0 Tehnička dokumentacija
 Ovdje ću opisati kako aplikacija radi te kako se ona koristi. Ovo su upute za korisnika i objašnjeni dijelovi aplikacije , kako radi i što sve sadrži, te funkcionalnosti koje podržava.
