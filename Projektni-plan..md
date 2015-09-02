@@ -104,12 +104,20 @@ Na donjoj slici je opisano dodavanje tv serija u aplikaciju:
 Na donjoj slici je opisano kontroliranje informacija spremljenih u aplikaciju:
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Kontrola%20informacija%20-%20Main.png)
 
-Na donjoj slici je opisano korisnikovo ažuriranje ppregledanih serija:
+Na donjoj slici je opisano korisnikovo ažuriranje pregledanih serija:
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Pregledano%20-%20Main.png)
 
 ##4.3 Dijagrami aktivnosti
 Dijagramima aktivnosti ću prikazati kako će se odvijati aktivnosti vođene unutarnjomlogikom procesiranja. Ovim dijagramima se ne prikazuju detaljno sve aktivnosti unutar nekog procesa. Ovaj dijagram služi za prikazivanje stanja i prijelaza izmeĎu stanja, a ta stanja nazivamo aktivnostima, a svaki od tih prijelaza mora imati početak i završetak u nekom stanju, ne mogu se nalaziti u nekom stanju između.Mi ćemo prikazati dijagrame aktivnosti za slučajeve korištenja koje smo naveli u glavnom slučaju korištenja.U našem modelu imamo dijagrame aktivnosti za slučajeve korištenja koji su važni za našu aplikaciju. Mi smo izdvojili dijagrame aktivnosti
 
+Na donjoj slici je opisano dodavanje informacija vezanih uz seriju:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Dodavanje%20informacija.png)
+Na donjoj slici je opisano dodavanje tv serija u aplikaciju:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Dodavanje%20serije.png)
+Na donjoj slici je opisano kontroliranje informacija spremljenih u aplikaciju:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Kontrola%20informacija.png)
+Na donjoj slici je opisano korisnikovo ažuriranje pregledanih serija:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Pregledano.png)
 ##4.4 Dijagram klasa
 Dijagram klasa prikazuje koncept u kojem se nalazi skup objekta slične strukture, ponašanja i veza, dok klasa označava opis skupa objekata koji dijele iste atribute, operacije odn. metode, veze i semantiku.
 U dijagramu klasa pokazat ćemo koje sve klase koristimo sa svim pripadnim atributima,
