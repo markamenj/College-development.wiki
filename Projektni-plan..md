@@ -94,6 +94,18 @@ Kao što smo već prije naveli korisničke zahtjeve, oni su vezani uz obavljanje
 ##4.2.Dijagrami slijeda
 Ovdje sam iz dijagrama slučajeva korištenja definirao prema opisu tijeka događaja tj. opisima koje sam stvorio za slučajeve korištenja dijagrame slijeda za navedene slučajeve korištenja.
 U dijagramima sam detaljno opisao koje se poruke i radnje obavljaju između korisnika i sustava prilikom korisničkog zahtjeva za nekom funkcionalnošću danog sustava. U dijagramima koje ću sada navesti, slijedno se može pratiti kako se pojedine poruke izmjenjuju unutar sustava te kako se ispunjava korisnički zahtjev po koracima koji su ovim dijagramima detaljno objašnjeni.
+Na donjoj slici je opisano dodavanje informacija vezanih uz seriju:
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Dodavanje%20informacija%20-%20Main2.png)
+
+Na donjoj slici je opisano dodavanje tv serija u aplikaciju:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Dodavanje%20serija%20-%20Main.png)
+
+Na donjoj slici je opisano kontroliranje informacija spremljenih u aplikaciju:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Kontrola%20informacija%20-%20Main.png)
+
+Na donjoj slici je opisano korisnikovo ažuriranje ppregledanih serija:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Pregledano%20-%20Main.png)
 
 ##4.3 Dijagrami aktivnosti
 Dijagramima aktivnosti ću prikazati kako će se odvijati aktivnosti vođene unutarnjomlogikom procesiranja. Ovim dijagramima se ne prikazuju detaljno sve aktivnosti unutar nekog procesa. Ovaj dijagram služi za prikazivanje stanja i prijelaza izmeĎu stanja, a ta stanja nazivamo aktivnostima, a svaki od tih prijelaza mora imati početak i završetak u nekom stanju, ne mogu se nalaziti u nekom stanju između.Mi ćemo prikazati dijagrame aktivnosti za slučajeve korištenja koje smo naveli u glavnom slučaju korištenja.U našem modelu imamo dijagrame aktivnosti za slučajeve korištenja koji su važni za našu aplikaciju. Mi smo izdvojili dijagrame aktivnosti
