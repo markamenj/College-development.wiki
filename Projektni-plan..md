@@ -72,6 +72,8 @@ Nakon što smo projektni plan za naš projekt definirali i objasnili te dogovori
 Prvo smo odredili koje su ključne točke projekta (prema rokovima za predaju faza u sklopu kolegija) te odredili koje aktivnosti u tim vremenskim rokovima moţemo odraditi,pazeći pritom na krajnji rok isporuke našeg programskog rješenja. Popis aktivnosti i ključnih termina odredili smo ovako:
 
 Gantogramom ću prikazati kako će se odvijati sve aktivnosti životnog ciklusa projekta. Kao i u svakom projektu neke će aktivnosti slijediti iz prethodnih dok će se neke moći paralelno odvijati, a takav prikaz nam najbolje moţe prikazati gantogram koji smo izradili na temelju popisa aktivnosti i rokova definiranih u našem planu projekta te on izgleda ovako:
+
+
 ###3.7.1. Proračun i budžet projekta
 Nakon određivanja svih rokova te podijele aktivnosti. Kada sam uspio vremenski odrediti trajanje projekta prema fazama imao sam temelj za izračun proračuna projekta. Budući da ćemo projekt izvršavati u fazama koje sam podijelio prema aktivnostima, svakoj aktivnosti sam odredio njezin trošak koji mi se činio najrealnijim. Kako radim cijeli projekt, od izrade samog plana, preko modeliranja, izrade aplikacije, njezinog testiranja i
 finalnog dovršavanja te izrade potpune dokumentacije došli smo do troška izrade.
@@ -134,9 +136,41 @@ Ovdje ću opisati kako aplikacija radi te kako se ona koristi. Ovo su upute za k
 
 ##5.1 Korisnička dokumentacija
 Ovo su upute za korisnika te opisane forme aplikacije TV serije
-Za ulazak u željeni modul kao i u samu aplikaciju potrebno je pokrenuti aplikaciju ppomoću njene ikone na desktopu.
+Za ulazak u samu aplikaciju potrebno je pokrenuti aplikaciju pomoću njene ikone na desktopu.
+Kada se aplikacij pokrene, pojavljuje se početna forma na kojoj korisnik može birati hoće li biti administrator, moderator ili običan korisnik.
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Form1.PNG)
+
+###5.1.1 Administrator
+Ako je korisnik odabrao da bude administrator pojaviti će mu se ova forma za unos lozinke. Administrator mora unijeti lozinku.
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminpass.PNG)
+
+Nakon uspješno unesene lozinke administratoru se pojavljuje slijedeća forma u kojoj mora odabrati koje će podatke vidjeti:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminstart.PNG)
+
+Ovako izgledaju forme za seriju, klijentseriju i osoblje. Na njima se trebaju unijeti svi podaci osim ID-a i onda odabrati neka od radnji tako da se stisne na odgovarajući gumb. Ovisno o odabiru pojaviti će vam se poruka za potvrdu i nakon toga potvrda da je akcija učinjena.
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/AdminKLserija.PNG)
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/AdminSerija.PNG)
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminosoblje.PNG)
+Forma za glumca je identična drugim formama ali se mora unijeti i ID glumca ili će se pojaviti greška:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminglumci.PNG)
+
+###5.1.2 Moderator
+Ako je korisnik odabrao da bude moderator pojaviti će mu se ova forma za unos lozinke. Moderator mora unijeti lozinku.
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/ModLogin.PNG)
+
+Nakon uspješno unesene lozinke moderatoru se pojavljuje slijedeća forma u kojoj mora odabrati koje će podatke vidjeti:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/ModStart.PNG)
+
+Ovako izgledaju forme za seriju i osoblje. Na njima se trebaju unijeti svi podaci osim ID-a i onda odabrati neka od radnji tako da se stisne na odgovarajući gumb. Ovisno o odabiru pojaviti će vam se poruka za potvrdu i nakon toga potvrda da je akcija učinjena.
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/ModSerija.PNG)
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Modosoblje.PNG)
+Forma za glumca je identična drugim formama ali se mora unijeti i ID glumca ili će se pojaviti greška:
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/MOdglumci.PNG)
 
 #6.0 Literatura
 
 1. Vježbe i skripte sa predmeta Programsko inženjerstvo
 http://elf.foi.hr/course/view.php?id=156
+2. Microsoft developer network
+https://msdn.microsoft.com/en-us/default.aspx
