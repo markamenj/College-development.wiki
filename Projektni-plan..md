@@ -133,31 +133,57 @@ Ovdje ću opisati kako aplikacija radi te kako se ona koristi. Ovo su upute za k
 
 ###5.0.1 Pojašnjenje važnih metoda u programu
 saveglumac()- sprema podatke iz datagridviewa u Adminglumci.cs u tablicu glumci.
+
 delglumac()- briše podatke iz datagridviewa u Adminglumci.cs iz tablice glumci.
+
 updateglumci()- ažurira podatke iz datagridviewa u Adminglumci.cs u tablicu glumci.
+
 saveklserija()- sprema podatke iz datagridviewa u AdminKLSerija.cs u tablicu Klijentserija.
+
 delklserija()- briše podatke iz datagridviewa u AdminKLSerija.cs iz tablice Klijentserija.
+
 updateklserija()- ažurira podatke iz datagridviewa u AdminKLSerija.cs u tablicu Klijentserija.
+
 InsertOsoblje()- sprema podatke iz datagridviewa u Adminosoblje.cs u tablicu osoblje.
+
 delosoblje()- briše podatke iz datagridviewa u Adminosoblje.cs iz tablice osoblje.
+
 updateosoblje()- ažurira podatke iz datagridviewa u Adminosoblje.cs u tablicu osoblje.
+
 InsertSerija()- sprema podatke iz datagridviewa u AdminSerija.cs u tablicu serija.
+
 delSerija()- briše podatke iz datagridviewa u AdminSerija.cs iz tablice serija.
+
 updateserija()- ažurira podatke iz datagridviewa u AdminSerija.cs u tablicu serija.
+
 InsertSerija()- sprema podatke iz datagridviewa u ModSerija.cs u tablicu serija.
+
 delSerija()- briše podatke iz datagridviewa u ModSerija.cs iz tablice serija.
+
 updateserija()- ažurira podatke iz datagridviewa u ModSerija.cs u tablicu serija.
+
 InsertOsoblje()- sprema podatke iz datagridviewa u Modosoblje.cs u tablicu osoblje.
+
 delosoblje()- briše podatke iz datagridviewa u Modosoblje.cs iz tablice osoblje.
+
 updateosoblje()- ažurira podatke iz datagridviewa u Modosoblje.cs u tablicu osoblje.
+
 saveglumac()- sprema podatke iz datagridviewa u MOdglumci.cs u tablicu glumci.
+
 delglumac()- briše podatke iz datagridviewa u MOdglumci.cs iz tablice glumci.
+
 updateglumci()- ažurira podatke iz datagridviewa u MOdglumci.cs u tablicu glumci.
+
 saveglumac()- sprema podatke iz datagridviewa u Glumciklijent.cs u tablicu glumci.
+
 InsertOsoblje()- sprema podatke iz datagridviewa u Klijentosoblje.cs u tablicu osoblje.
+
 InsertSerija()- sprema podatke iz datagridviewa u Klijentserija.cs u tablicu serija.
+
 saveklserija()- sprema podatke iz datagridviewa u Klijentserijaklijent.cs u tablicu Klijentserija.
+
 delklserija()- briše podatke iz datagridviewa u Klijentserijaklijent.cs iz tablice Klijentserija.
+
 updateklserija()- ažurira podatke iz datagridviewa u Klijentserijaklijent.cs u tablicu Klijentserija.
 
 ##5.1 Korisnička dokumentacija
