@@ -1,3 +1,3 @@
-Welcome to the College-development wiki!
+Dobrodošli na wiki
 # Projektni plan
 [https://github.com/markamenj/College-development/wiki/Projektni-plan.](https://github.com/markamenj/College-development/wiki/Projektni-plan.)
