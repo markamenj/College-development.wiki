@@ -260,6 +260,8 @@ Za sada je lozinka za admina "admin" a za moderatora "mod"
 #6.0 Literatura
 
 1. Vježbe i skripte sa predmeta Programsko inženjerstvo
+
 http://elf.foi.hr/course/view.php?id=156
 2. Microsoft developer network
+
 https://msdn.microsoft.com/en-us/default.aspx
