@@ -1,7 +1,5 @@
 #Upoznavanje sa zahtjevima
 
-# 2.0 Upoznavanje sa zahtjevima aplikacije
-
 Ovdje ćemo ukratko objasniti što se zahtijeva izradom aplikacije pod nazivom Tv serije. Kao što smo već u uvodnom dijelu naveli, aplikacija će služiti za dobavljanje informacija o tv emisijama. Ovaj proces se temelji na nekoliko informacija koje bi korisniku trebale biti dostupne te na učesnicima:
 - korisnik
 - administrator
