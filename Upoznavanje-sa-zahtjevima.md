@@ -17,4 +17,3 @@ Svaki modul će biti razvijan kao dio cjelovite aplikacije. Ali će se oni svi s
 Definiranjem korisničkih zahtjeva stvoriti ćemo temelj za izradu aplikacije. Ovaj projekt će korisničke zahtjeve koji dolaze iz poslovne domene najprije pokušati razumjeti u potpunosti da bi ih zatim mogao specificirati primjenom alata za modeliranje, u našem slučaju UML alata VisualParadigm koji će omogućiti osnovu za aplikaciju. Svaki modul aplikacije ima posebne zahtjeve.Ti zahtjevi su:
 * pregled serija i informacija o njima
 * dodavanje informacija o pregledanim serijama
-Nakon definiranih i priopćenih korisničkih zahtjeva kreće se dalje u razradu projekta.
