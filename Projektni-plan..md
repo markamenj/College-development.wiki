@@ -29,6 +29,7 @@ Definiranjem korisničkih zahtjeva stvoriti ćemo temelj za izradu aplikacije. O
 -dodavanje informacija o pregledanim serijama
 Nakon definiranih i priopćenih korisničkih zahtjeva kreće se dalje u razradu projekta.
 
+[Izrada plana projekta](https://github.com/markamenj/College-development/wiki/Izrada-plana-projekta)
 # 3.0 Izrada plana projekta
 
 Plan projekta moram napraviti kako bi definirao tehnologiju pomoću koje ćemo ostvariti konačno rješenje te metodike koje ćemo koristiti kod rješavanja problema. Također moram definirati i ključne
@@ -83,6 +84,7 @@ Nakon određivanja svih rokova te podijele aktivnosti. Kada sam uspio vremenski 
 Nakon zaprimljenih korisničkih zahtjeva, te našeg pristanka na izradu programskog rješenja, u dogovoru s naručiteljem odlučeno je da konačan budžet projekta neće biti unaprijed definiran, nego smo dobili okvirni iznos oko kojeg smo se trebali složiti. Kao što znamo da se i inače događa s razvojem programskih rješenja, i nama je dana mala novčana sloboda do konačnog iznosa koji je naručitelj spreman platiti. Vođeni s tom spoznajom i tržišnim cijenama, te mojim znanjem i mogućnostima (tek sada učim razvijati programska rješenja) procijenio sam proračun projekta.
 Pod pretpostavkom satnice od 20kn, ukupnog trajanja razvoja, ukupnih troškova rada računala i troškova softvera koji se koristio u razvoju, kao i troška veze na internet za vrijeme rada došli smo do budžeta od 15000 kn.
 
+[Izrada modela aplikacije i tehnička dokumentacija](https://github.com/markamenj/College-development/wiki/Izrada-modela-aplikacije-i-tehni%C4%8Dka-dokumentacija)
 #4.0 Izrada modela aplikacije
 Ovdje će biti izrađen model aplikacije. Na temelju već otprije definiranih korisničkih zahtijeva, izraditi ću model poslovne domene tj. UML dijagrame (slučajeva korištenja, slijeda, aktivnosti), te ERA model, nakon čega ću već imati i osnovu za dizajn prvih skica ekrana.
 
@@ -187,6 +189,7 @@ delklserija()- briše podatke iz datagridviewa u Klijentserijaklijent.cs iz tabl
 
 updateklserija()- ažurira podatke iz datagridviewa u Klijentserijaklijent.cs u tablicu Klijentserija.
 
+[Korisnička dokumentacija](https://github.com/markamenj/College-development/wiki/Korisni%C4%8Dka-dokumentacija)
 ##5.1 Korisnička dokumentacija
 Ovo su upute za korisnika te opisane forme aplikacije TV serije
 Za ulazak u samu aplikaciju potrebno je pokrenuti aplikaciju pomoću njene ikone na desktopu.
