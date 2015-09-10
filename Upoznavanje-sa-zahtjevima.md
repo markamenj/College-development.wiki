@@ -13,7 +13,7 @@ Ovaj projekt će se odijeliti na nekoliko modula:
 -administratorski modul
 Svaki modul će biti razvijan kao dio cjelovite aplikacije. Ali će se oni svi spajati na bazu podataka. Unutar baze podataka će presudnu ulogu imati ERA model jer će opisati sadržaj baze podataka.
 
-## korisnički zahtjevi
+## Korisnički zahtjevi
 Definiranjem korisničkih zahtjeva stvoriti ćemo temelj za izradu aplikacije. Ovaj projekt će korisničke zahtjeve koji dolaze iz poslovne domene najprije pokušati razumjeti u potpunosti da bi ih zatim mogao specificirati primjenom alata za modeliranje, u našem slučaju UML alata VisualParadigm koji će omogućiti osnovu za aplikaciju. Svaki modul aplikacije ima posebne zahtjeve.Ti zahtjevi su:
 -pregled serija i informacija o njima
 -dodavanje informacija o pregledanim serijama
