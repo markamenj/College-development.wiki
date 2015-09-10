@@ -1,4 +1,4 @@
-# 1.0 Uvod
+# Uvod
 
 U sklopu izrade projekta iz kolegija Programsko inženjerstvo,ovaj projekt ima za cilj izradu aplikacije za pregled sadržaja tv serija. U ovome projektu se pokušava zadovoljiti želja korisnika za brz pristup informacijama o sadržaju unutar tv serija, kao i lagano dodavanje i moderiranje istih informacija.
 
@@ -6,6 +6,7 @@ Kako je u timu samo jedna osoba,radi jednostavnosti održavanja aplikacija će s
 
 Ovaj projekt će biti odrađen kroz pojedine faze razvoja. Na početku je potrebno odrediti plan projekta te  definirati sve potrebne aktivnosti,  odabrati  tehnologiju  i  metodiku razvoja,odrediti ključne vremenske  trenutke razvoja našeg modula projekta,te za sve to definirati proračun koji će nam pobliže dati  vrijednost  našeg  projekta.  Nakon  toga  ćemo krenuti s izradom modela gdje ćemo korisničke zahtjeve preko UML dijagrama pretvoriti u modele koji će nam biti temelj izradu aplikacije. Na temelju ERA modela i izgenerirane baze, dizajna aplikacije krenuti ćemo na izradu aplikacije, koja će biti u određenim dijelovima izrade testirana te detaljno dokumentirana u projektnoj dokumentaciji
 
+[Upoznavanje sa zahtjevima](https://github.com/markamenj/College-development/wiki/Upoznavanje-sa-zahtjevima)
 # 2.0 Upoznavanje sa zahtjevima aplikacije
 
 Ovdje ćemo ukratko objasniti što se zahtijeva izradom aplikacije pod nazivom Tv serije. Kao što smo već u uvodnom dijelu naveli, aplikacija će služiti za dobavljanje informacija o tv emisijama. Ovaj proces se temelji na nekoliko informacija koje bi korisniku trebale biti dostupne te na učesnicima:
