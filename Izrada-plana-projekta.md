@@ -13,19 +13,15 @@ Ovaj projekt će biti ostvaren solo radom. Sve uloge će preuzeti Mario Kamenjak
 Ovdje ću prikazati kako će teći aktivnosti projekta i prikazati ću vremenski plan.Prije nego što krenemo sa rješavanjem problema same problemske domene projekta,tj. izradom aplikacije, moramo vremenski odrediti kako će se odvijati faze te aktivnosti unutar tih faza.
 Projekt će se odvijati u tri faze:
 
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+broj faze | Sadržaj faze
+----|------
+1 | Izrada plana projekta, ponude naručitelju te izrada početnih dijagrama u UML-u.
+2 | Izrada modela projekta u UML-u, izrada ERA projekta i SQL skripte,dizajn ekrana.
+3 | Realizacija modela projekta tj. izrada aplikacije te testiranje aplikacije. Na kraju dopuna finalne dokumentacije, koja se kontinuirano izrađivala razvojem projekta.
 
--Faza 1. – izrada plana projekta, ponude naručitelju te izrada početnih dijagrama u
-UML-u.
--Faza 2. – izrada modela projekta u UML-u, izrada ERA projekta i SQL skripte,
-dizajn ekrana.
--Faza 3. – realizacija modela projekta tj. izrada aplikacije te testiranje aplikacije. Na
-kraju dopuna finalne dokumentacije, koja se kontinuirano izraĎivala razvojem
-projekta.
+
+-Faza 2. – izrada modela projekta u UML-u, izrada ERA projekta i SQL skripte,dizajn ekrana.
+-Faza 3. – Realizacija modela projekta tj. izrada aplikacije te testiranje aplikacije. Na kraju dopuna finalne dokumentacije, koja se kontinuirano izrađivala razvojem projekta.
 Radno vrijeme neću definirati budući da sam nezaposleni student.
 
 ##Resursi
