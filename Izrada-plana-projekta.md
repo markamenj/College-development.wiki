@@ -33,7 +33,7 @@ Kod odabira tehnologije koju ćemo koristiti kako bi izradili projekt vodio sam 
 Sama baza podataka je napravljena po model first principu pomoću Entity framework tehnologije.
 
 ## Ključne točke projekta
-Prva faza je planiranje projekta. Ovdje sedefinira metodika razvoja i odabire tehnologija te se rasporeĎuje posao na projektu među članovima projektnog tima. Nakon toga slijedi modeliranje. Modeliranje uključuje pregled i analizu poslovne domene te nakon toga modeliranje poslovne domene i baze podataka. Nakon modeliranja slijedi izrada aplikacije. Nakon što je aplikacija izrađena i testirana slijedi zadnja faza, obrana projekta. Ovdje prikazujemo svoj programski proizvod i nadam se da zadovoljava potrebne uvjete.
+Prva faza je planiranje projekta. Ovdje sedefinira metodika razvoja i odabire tehnologija. Nakon toga slijedi modeliranje. Modeliranje uključuje pregled i analizu poslovne domene te nakon toga modeliranje poslovne domene i baze podataka. Nakon modeliranja slijedi izrada aplikacije. Nakon što je aplikacija izrađena i testirana slijedi zadnja faza, obrana projekta. Ovdje prikazujemo svoj programski proizvod i nadam se da zadovoljava potrebne uvjete.
 
 ##Projektni plan izrađen u MS Project-u
 Nakon što smo projektni plan za naš projekt definirali i objasnili te dogovorili sve važne detalje, termine i ključne točke našeg projekta, te se dogovorili kojim ćemo metodološkim pristupom rješavati naš programski zadatak, plan smo detaljno razradili u programu MS Project. Kako ovaj program omogućava kvalitetnu izradu i praćenje odvijanja samog projekta te u obliku raznih izvještaja omogućuje izradu proračuna i praćenje troškova, svoj smo plan izradili upravo u ovom alatu (kao što nam je preporučeno u sklopu izvođenja projekta na ovom kolegiju).
