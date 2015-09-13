@@ -1,4 +1,4 @@
-Plan projekta moram napraviti kako bi definirao tehnologiju pomoću koje ćemo ostvariti konačno rješenje te metodike koje ćemo koristiti kod rješavanja problema. Također moram definirati i ključne
+Plan projekta moram napraviti kako bi definirao tehnologiju pomoću koje ćemo ostvariti konačno rješenje te metode koje ćemo koristiti kod rješavanja problema. Također moram definirati i ključne
 točke projekta te podijeliti aktivnosti po fazama razvoja naše aplikacije, a to ću sve
 prikazati gantogramom kako bi mogli vidjeti slijed događaja kako će se odvijati u projektu.
 Na kraju, moram definirati proračun projekta kako bi utvrdio koliko će okvirno biti potrebno
@@ -25,12 +25,11 @@ Radno vrijeme neću definirati budući da sam nezaposleni student.
 Resursi koje ću koristiti za izradu programskog rješenja su jedno računalo. To računalo posjedujem od prije. 
 
 ## Metodika razvoja i odabir tehnologije
-Metodiku za razvoj aplikacije ću temeljiti na RUP 3 metodi, a sastoji se od dvije dimenzije. To su vremenska dimenzija u kojoj se prikazuje kako se proces odvija kroz vrijeme, te sadržajna dimenzija koja prikazuje podjelu zadataka prema vrsti zahtjeva koji se moraju ispuniti. U ovoj fazi izrade projekta u sklopu ovog kolegija u kojoj se trenutno nalazim je prva faza koja se odnosi na logičko oblikovanje. U ovom dijelu radim plan izrade projekta, dodjeljujemo uloge i aktivnosti u projektu. Drugi dio metodike razvoja je
-fizičko oblikovanje. Taj dio se odnosi na izvedbu programske potpore.
-Kod odabira tehnologije koju ćemo koristiti kako bi izradili projekt vodio sam se idejom da maksimalno iskoristimo ono što jesmo i što ćemo naučiti na vježbama, pa smo uglavnom odabrali ono što i učimo, a to je slijedeće:
+Metode za razvoj aplikacije ću temeljiti na RUP 3 metodi, a sastoji se od dvije dimenzije. To su vremenska dimenzija u kojoj se prikazuje kako se proces odvija kroz vrijeme, te sadržajna dimenzija koja prikazuje podjelu zadataka prema vrsti zahtjeva koji se moraju ispuniti. U ovoj fazi izrade projekta u sklopu ovog kolegija u kojoj se trenutno nalazim je prva faza koja se odnosi na logičko oblikovanje. U ovom dijelu radim plan izrade projekta, dodjeljujemo uloge i aktivnosti u projektu. Drugi dio metodike razvoja je fizičko oblikovanje. Taj dio se odnosi na izvedbu programske potpore.
+Kod odabira tehnologije koju ćemo koristiti kako bi izradili projekt vodio sam se idejom da maksimalno iskoristim ono što jesam i što ću naučiti na vježbama, pa sam uglavnom odabro ono što i učim, a to je slijedeće:
 -MS Visual Studio  – primarni razlog za odabir ovog alata je isti kao i kod prethodnog. Fakultet je partner s Microsoftom i dostupan nam je besplatno. Koristit ćemo ga za razvoj programskog proizvoda.
--MS SQL Server  – ovaj sustav za upravljanje bazama podataka će nam koristitiza kreiranje potrebnih baza podataka.
-Sama baza podataka je napravljena po model first principu pomoću Linq to SQL tehnologije.
+-MS SQL Server  – ovaj sustav za upravljanje bazama podataka će mi koristiti za kreiranje potrebnih baza podataka.
+Sama baza podataka je napravljena po model first principu pomoću Entity framework tehnologije.
 
 ## Ključne točke projekta
 Prva faza je planiranje projekta. Ovdje sedefinira metodika razvoja i odabire tehnologija te se rasporeĎuje posao na projektu među članovima projektnog tima. Nakon toga slijedi modeliranje. Modeliranje uključuje pregled i analizu poslovne domene te nakon toga modeliranje poslovne domene i baze podataka. Nakon modeliranja slijedi izrada aplikacije. Nakon što je aplikacija izrađena i testirana slijedi zadnja faza, obrana projekta. Ovdje prikazujemo svoj programski proizvod i nadam se da zadovoljava potrebne uvjete.
