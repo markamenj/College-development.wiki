@@ -13,15 +13,13 @@ Ovaj projekt će biti ostvaren solo radom. Sve uloge će preuzeti Mario Kamenjak
 Ovdje ću prikazati kako će teći aktivnosti projekta i prikazati ću vremenski plan.Prije nego što krenemo sa rješavanjem problema same problemske domene projekta,tj. izradom aplikacije, moramo vremenski odrediti kako će se odvijati faze te aktivnosti unutar tih faza.
 Projekt će se odvijati u tri faze:
 
-broj faze | Sadržaj faze
+Broj faze | Sadržaj faze
 ----|------
 1 | Izrada plana projekta, ponude naručitelju te izrada početnih dijagrama u UML-u.
 2 | Izrada modela projekta u UML-u, izrada ERA projekta i SQL skripte,dizajn ekrana.
 3 | Realizacija modela projekta tj. izrada aplikacije te testiranje aplikacije. Na kraju dopuna finalne dokumentacije, koja se kontinuirano izrađivala razvojem projekta.
 
 
--Faza 2. – izrada modela projekta u UML-u, izrada ERA projekta i SQL skripte,dizajn ekrana.
--Faza 3. – Realizacija modela projekta tj. izrada aplikacije te testiranje aplikacije. Na kraju dopuna finalne dokumentacije, koja se kontinuirano izrađivala razvojem projekta.
 Radno vrijeme neću definirati budući da sam nezaposleni student.
 
 ##Resursi
@@ -50,4 +48,4 @@ Gantogramom ću prikazati kako će se odvijati sve aktivnosti životnog ciklusa 
 ### Proračun i budžet projekta
 Nakon određivanja svih rokova te podijele aktivnosti. Kada sam uspio vremenski odrediti trajanje projekta prema fazama imao sam temelj za izračun proračuna projekta. Budući da ću projekt izvršavati u fazama koje sam podijelio prema aktivnostima, svakoj aktivnosti sam odredio njezin trošak koji mi se činio najrealnijim. Kako radim cijeli projekt, od izrade samog plana, preko modeliranja, izrade aplikacije, njezinog testiranja ifinalnog dovršavanja te izrade potpune dokumentacije došli smo do troška izrade.
 Nakon zaprimljenih korisničkih zahtjeva, te našeg pristanka na izradu programskog rješenja, u dogovoru s naručiteljem odlučeno je da konačan budžet projekta neće biti unaprijed definiran, nego smo dobili okvirni iznos oko kojeg smo se trebali složiti. Kao što znamo da se i inače događa s razvojem programskih rješenja, i nama je dana mala novčana sloboda do konačnog iznosa koji je naručitelj spreman platiti. Vođeni s tom spoznajom i tržišnim cijenama, te mojim znanjem i mogućnostima (tek sada učim razvijati programska rješenja) procijenio sam proračun projekta.
-Pod pretpostavkom satnice od 50kn, ukupnog trajanja razvoja, ukupnih troškova rada računala i troškova softvera koji se koristio u razvoju, kao i troška veze na internet za vrijeme rada došli smo do budžeta od 15000 kn.
+Pod pretpostavkom satnice od 50kn[3], ukupnog trajanja razvoja, ukupnih troškova rada računala i troškova softvera koji se koristio u razvoju, kao i troška veze na internet za vrijeme rada došli smo do budžeta od 45000 kn.
