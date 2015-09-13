@@ -24,6 +24,13 @@ Forma za glumca je identična drugim formama ali se mora unijeti i ID glumca ili
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminglumci.PNG)
 
+**Update, Delete i Insert potvrde**
+Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no:
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Deletescreen.PNG)
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Savescreen.PNG)
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Updatescreen.PNG)
+
 ###Moderator
 Ako je korisnik odabrao da bude moderator pojaviti će mu se ova forma za unos lozinke. Moderator mora unijeti lozinku.
 
@@ -42,6 +49,13 @@ Forma za glumca je identična drugim formama ali se mora unijeti i ID glumca ili
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/MOdglumci.PNG)
 
+**Update, Delete i Insert potvrde**
+Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no:
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Deletescreen.PNG)
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Savescreen.PNG)
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Updatescreen.PNG)
+
 ###Korisnik
 Ako je korisnik odabrao da bude običan korisnik njemu se pojavljuje slijedeća forma u kojoj mora odabrati koje će podatke vidjeti:
 
@@ -59,7 +73,7 @@ Forma za glumca je identična prijašnjim dvjema formama ali se mora unijeti i I
 Klijent također ima dostupnu formu klijentserija gdje umeće vlastite informacije o nekoj seriji koju je pogledao, tu mu je omogućeno i mijenjanje i brisanje podataka. Mora unijeti sve osim ID-a:
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Klijentserijaklijent.PNG)
 
-###Update, Delete i Insert potvrde
+**Update, Delete i Insert potvrde**
 Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no:
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Deletescreen.PNG)
