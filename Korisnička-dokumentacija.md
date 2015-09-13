@@ -10,6 +10,10 @@ Ako je korisnik odabrao da bude administrator pojaviti će mu se ova forma za un
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminpass.PNG)
 
+Ako je upisana kriva lozinka pojaviti će se ova poruka:
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/badpassword.PNG)
+
 Nakon uspješno unesene lozinke administratoru se pojavljuje slijedeća forma u kojoj mora odabrati koje će podatke vidjeti:
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminstart.PNG)
@@ -35,6 +39,10 @@ Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) pot
 Ako je korisnik odabrao da bude moderator pojaviti će mu se ova forma za unos lozinke. Moderator mora unijeti lozinku.
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/ModLogin.PNG)
+
+Ako je upisana kriva lozinka pojaviti će se ova poruka:
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/badpassword.PNG)
 
 Nakon uspješno unesene lozinke moderatoru se pojavljuje slijedeća forma u kojoj mora odabrati koje će podatke vidjeti:
 
