@@ -12,6 +12,11 @@ Ovaj projekt će biti ostvaren solo radom. Sve uloge će preuzeti Mario Kamenjak
 
 Ovdje ću prikazati kako će teći aktivnosti projekta i prikazati ću vremenski plan.Prije nego što krenemo sa rješavanjem problema same problemske domene projekta,tj. izradom aplikacije, moramo vremenski odrediti kako će se odvijati faze te aktivnosti unutar tih faza.
 Projekt će se odvijati u tri faze:
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 -Faza 1. – izrada plana projekta, ponude naručitelju te izrada početnih dijagrama u
 UML-u.
 -Faza 2. – izrada modela projekta u UML-u, izrada ERA projekta i SQL skripte,
