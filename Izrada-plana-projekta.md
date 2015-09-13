@@ -28,8 +28,8 @@ Resursi koje ću koristiti za izradu programskog rješenja su jedno računalo. T
 ## Metodika razvoja i odabir tehnologije
 Metode za razvoj aplikacije ću temeljiti na RUP 3 metodi, a sastoji se od dvije dimenzije. To su vremenska dimenzija u kojoj se prikazuje kako se proces odvija kroz vrijeme, te sadržajna dimenzija koja prikazuje podjelu zadataka prema vrsti zahtjeva koji se moraju ispuniti. U ovoj fazi izrade projekta u sklopu ovog kolegija u kojoj se trenutno nalazim je prva faza koja se odnosi na logičko oblikovanje. U ovom dijelu radim plan izrade projekta, dodjeljujemo uloge i aktivnosti u projektu. Drugi dio metodike razvoja je fizičko oblikovanje. Taj dio se odnosi na izvedbu programske potpore.
 Kod odabira tehnologije koju ćemo koristiti kako bi izradili projekt vodio sam se idejom da maksimalno iskoristim ono što jesam i što ću naučiti na vježbama, pa sam uglavnom odabro ono što i učim, a to je slijedeće:
--MS Visual Studio  – primarni razlog za odabir ovog alata je isti kao i kod prethodnog. Fakultet je partner s Microsoftom i dostupan nam je besplatno. Koristit ćemo ga za razvoj programskog proizvoda.
--MS SQL Server  – ovaj sustav za upravljanje bazama podataka će mi koristiti za kreiranje potrebnih baza podataka.
+* MS Visual Studio  – primarni razlog za odabir ovog alata je isti kao i kod prethodnog. Fakultet je partner s Microsoftom i dostupan nam je besplatno. Koristit ćemo ga za razvoj programskog proizvoda.
+* MS SQL Server  – ovaj sustav za upravljanje bazama podataka će mi koristiti za kreiranje potrebnih baza podataka.
 Sama baza podataka je napravljena po model first principu pomoću Entity framework tehnologije.
 
 ## Ključne točke projekta
