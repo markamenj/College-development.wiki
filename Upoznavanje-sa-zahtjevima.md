@@ -5,12 +5,6 @@ Ovdje ćemo ukratko objasniti što se zahtijeva izradom aplikacije pod nazivom T
 - moderator
 
 Svaka tv serija ima neke svoje informacije koje su javnosti dostupne. Naša aplikacija će podržavati evidenciju i prikaz tih informacija. Nakon izvršenih ovih zadataka specificiranja i modeliranja koji će omogućiti izradu same aplikacije i izrade ponude za klijenta, nadam se da ću uspješno obraniti projekt. Korisniku se mora omogućiti unošenje informacija o pogledanim epizodama.
-
-Ovaj projekt će se odijeliti na nekoliko modula:
-* korisnički modul
-* moderatorski modul
-* administratorski modul
-
 Unutar baze podataka će presudnu ulogu imati ERA model jer će opisati sadržaj baze podataka.
 
 ## Korisnički zahtjevi
