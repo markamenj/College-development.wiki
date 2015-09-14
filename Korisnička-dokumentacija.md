@@ -1,9 +1,20 @@
 
-Ovo su upute za korisnika te opisane forme aplikacije TV serije. Za ulazak u samu aplikaciju potrebno je pokrenuti aplikaciju pomoću njene ikone na desktopu. Kada se aplikacija pokrene, pojavljuje se početna forma na kojoj korisnik može birati hoće li biti administrator, moderator ili običan korisnik.
+Ovo su upute za korisnika te opisane forme aplikacije TV serije. Za ulazak u samu aplikaciju potrebno je pokrenuti aplikaciju pomoću njene ikone na desktopu.
+
+Sadržaj:
+
+Red. br. | Naslov
+----|------|----
+1 | Korisnik
+2 | Moderator
+3 | Administrator
+4 | Lozinke moderatora i administratora
+
+Kada se aplikacija pokrene, pojavljuje se početna forma na kojoj korisnik može birati hoće li biti administrator, moderator ili običan korisnik.
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Form1.PNG)
 
-###Korisnik
+# 1 Korisnik
 Ako je korisnik odabrao da bude običan korisnik njemu se pojavljuje slijedeća forma u kojoj mora odabrati koje će podatke vidjeti:
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Klijentstart.PNG)
@@ -20,16 +31,14 @@ Forma za glumca je identična prijašnjim dvjema formama ali se mora unijeti i I
 Klijent također ima dostupnu formu klijentserija gdje umeće vlastite informacije o nekoj seriji koju je pogledao, tu mu je omogućeno i mijenjanje i brisanje podataka. Mora unijeti sve osim ID-a:
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Klijentserijaklijent.PNG)
 
-**Update, Delete i Insert potvrde**
-
-Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no:
+Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no. One se pojavljuju na pritisak za izvršenje radnji povezanih sa bazom podataka:
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Deletescreen.PNG)
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Savescreen.PNG)
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Updatescreen.PNG)
 
 
-###Moderator
+# 2 Moderator
 Ako je korisnik odabrao da bude moderator pojaviti će mu se ova forma za unos lozinke. Moderator mora unijeti lozinku. Alternativno za prekid radnje može pritisnuti gumb cancel.
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/ModLogin.PNG)
@@ -51,15 +60,14 @@ Forma za glumca je identična drugim formama ali se mora unijeti i ID glumca ili
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/MOdglumci.PNG)
 
-**Update, Delete i Insert potvrde**
-Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no:
+Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no. One se pojavljuju na pritisak za izvršenje radnji povezanih sa bazom podataka:
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Deletescreen.PNG)
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Savescreen.PNG)
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Updatescreen.PNG)
 
 
-###Administrator
+# 3 Administrator
 Ako je korisnik odabrao da bude administrator pojaviti će mu se ova forma za unos lozinke. Administrator mora unijeti lozinku. Alternativno za prekid radnje može pritisnuti gumb cancel.
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminpass.PNG)
@@ -82,13 +90,12 @@ Forma za glumca je identična drugim formama ali se mora unijeti i ID glumca ili
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminglumci.PNG)
 
-**Update, Delete i Insert potvrde**
-Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no:
+Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no. One se pojavljuju na pritisak za izvršenje radnji povezanih sa bazom podataka::
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Deletescreen.PNG)
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Savescreen.PNG)
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Updatescreen.PNG)
 
 
-###Lozinke moderatora i admina.
+# 4 Lozinke moderatora i administratora
 Za sada je lozinka za admina "admin" a za moderatora "mod"
