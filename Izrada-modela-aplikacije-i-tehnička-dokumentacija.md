@@ -8,18 +8,37 @@ Kao što smo već prije naveli korisničke zahtjeve, oni su vezani uz obavljanje
 ##Dijagrami slijeda
 Ovdje sam iz dijagrama slučajeva korištenja definirao prema opisu tijeka događaja tj. opisima koje sam stvorio za slučajeve korištenja dijagrame slijeda za navedene slučajeve korištenja.
 U dijagramima sam detaljno opisao koje se poruke i radnje obavljaju između korisnika i sustava prilikom korisničkog zahtjeva za nekom funkcionalnošću danog sustava. U dijagramima koje ću sada navesti, slijedno se može pratiti kako se pojedine poruke izmjenjuju unutar sustava te kako se ispunjava korisnički zahtjev po koracima koji su ovim dijagramima detaljno objašnjeni.
-Na donjoj slici je opisano dodavanje informacija vezanih uz seriju:
+
+Na prvoj slici je dijagram slijeda za autentifikaciju administratora i moderatora:
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Autentifikacija%20Moderatora%20i%20Administratora.png)
+
+Na donjoj slici je opisano dodavanje informacija vezanih uz seriju iz perspektive moderatora ili administratora:
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Dodavanje%20informacija%20-%20Main2.png)
 
-Na donjoj slici je opisano dodavanje tv serija u aplikaciju:
+Zatim iz perspektive običnog korisnika:
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Dodavanje%20infromacija-Korisnik.png)
+
+Na donjoj slici je opisano dodavanje tv serija u aplikaciju iz perspektive moderatora ili administratora:
+
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Dodavanje%20serija%20-%20Main.png)
 
-Na donjoj slici je opisano kontroliranje informacija spremljenih u aplikaciju:
+Zatim iz perspektive običnog korisnika:
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Dodavanje%20serija%20korisnik.png)
+
+Na donjoj slici je opisano kontroliranje informacija spremljenih u aplikaciju iz perspektive moderatora ili administratora:
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Kontrola%20informacija%20-%20Main.png)
 
-Na donjoj slici je opisano korisnikovo ažuriranje pregledanih serija:
+Na donjoj slici je opisano korisnikovo ažuriranje pregledanih serija iz perspektive administratora:
+
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Pregledano%20-%20Main.png)
+
+Zatim iz perspektive korisnika:
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Pregledano-korisnik.png)
 
 ##Dijagrami aktivnosti
 Dijagramima aktivnosti ću prikazati kako će se odvijati aktivnosti vođene unutarnjomlogikom procesiranja. Ovim dijagramima se ne prikazuju detaljno sve aktivnosti unutar nekog procesa. Ovaj dijagram služi za prikazivanje stanja i prijelaza izmeĎu stanja, a ta stanja nazivamo aktivnostima, a svaki od tih prijelaza mora imati početak i završetak u nekom stanju, ne mogu se nalaziti u nekom stanju između.Mi ćemo prikazati dijagrame aktivnosti za slučajeve korištenja koje smo naveli u glavnom slučaju korištenja.U našem modelu imamo dijagrame aktivnosti za slučajeve korištenja koji su važni za našu aplikaciju. Mi smo izdvojili dijagrame aktivnosti
