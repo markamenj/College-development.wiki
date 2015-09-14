@@ -1,7 +1,5 @@
 
-Ovo su upute za korisnika te opisane forme aplikacije TV serije
-Za ulazak u samu aplikaciju potrebno je pokrenuti aplikaciju pomoću njene ikone na desktopu.
-Kada se aplikacij pokrene, pojavljuje se početna forma na kojoj korisnik može birati hoće li biti administrator, moderator ili običan korisnik.
+Ovo su upute za korisnika te opisane forme aplikacije TV serije. Za ulazak u samu aplikaciju potrebno je pokrenuti aplikaciju pomoću njene ikone na desktopu. Kada se aplikacija pokrene, pojavljuje se početna forma na kojoj korisnik može birati hoće li biti administrator, moderator ili običan korisnik.
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Form1.PNG)
 
@@ -23,6 +21,7 @@ Klijent također ima dostupnu formu klijentserija gdje umeće vlastite informaci
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Klijentserijaklijent.PNG)
 
 **Update, Delete i Insert potvrde**
+
 Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) potvrde, korisnik može odabrati yes ili no:
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Deletescreen.PNG)
@@ -31,7 +30,7 @@ Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) pot
 
 
 ###Moderator
-Ako je korisnik odabrao da bude moderator pojaviti će mu se ova forma za unos lozinke. Moderator mora unijeti lozinku.
+Ako je korisnik odabrao da bude moderator pojaviti će mu se ova forma za unos lozinke. Moderator mora unijeti lozinku. Alternativno za prekid radnje može pritisnuti gumb cancel.
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/ModLogin.PNG)
 
@@ -61,7 +60,7 @@ Ovako izgledaju update,delete i insert(koja u ovom slučaju ima naslov save) pot
 
 
 ###Administrator
-Ako je korisnik odabrao da bude administrator pojaviti će mu se ova forma za unos lozinke. Administrator mora unijeti lozinku.
+Ako je korisnik odabrao da bude administrator pojaviti će mu se ova forma za unos lozinke. Administrator mora unijeti lozinku. Alternativno za prekid radnje može pritisnuti gumb cancel.
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Uipics/Adminpass.PNG)
 
