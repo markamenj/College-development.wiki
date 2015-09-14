@@ -1,7 +1,12 @@
-Dobrodošli na wiki aplikacije TV serije. Maintainer: Mario Kamenjak
+Dobrodošli na wiki aplikacije TV serije. 
+Maintainer: Mario Kamenjak
+
 GUI dizajner: Mario Kamenjak
+
 Dizajner baze: Mario Kamenjak
+
 Spisatelj dokumentacije: Mario Kamenjak
+
 Glavni programer: Mario Kamenjak
 
 Sadržaj dokumentacije:
