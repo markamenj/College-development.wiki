@@ -1,11 +1,10 @@
 
-Ovdje ćemo ukratko objasniti što se zahtijeva izradom aplikacije pod nazivom Tv serije. Kao što smo već u uvodnom dijelu naveli, aplikacija će služiti za dobavljanje informacija o tv emisijama. Ovaj proces se temelji na nekoliko informacija koje bi korisniku trebale biti dostupne te na učesnicima:
+Ovdje ćemo ukratko objasniti što se zahtijeva izradom aplikacije pod nazivom Tv serije. Aplikacija će služiti za dobavljanje informacija o tv emisijama. Ovaj proces se temelji na nekoliko informacija koje bi korisniku trebale biti dostupne te na učesnicima:
 - korisnik
 - administrator
 - moderator
 
-Svaka tv serija ima neke svoje informacije koje su javnosti dostupne.Naša aplikacija će podržavati evidenciju i prikaz tih informacija.
-Nakon izvršenih ovih zadataka koji će omogućiti izradu same aplikacije i izrade ponude za klijenta,nadam se da ću uspješno obraniti projekt.KOrisniku se mora omogućiti unošenje informacija o pogledanim epizodama,Međutim bitno je da korisnik to može učiniti samo sa serijama koje već jesu u bazi podataka.
+Svaka tv serija ima neke svoje informacije koje su javnosti dostupne. Naša aplikacija će podržavati evidenciju i prikaz tih informacija. Nakon izvršenih ovih zadataka specificiranja i modeliranja koji će omogućiti izradu same aplikacije i izrade ponude za klijenta,nadam se da ću uspješno obraniti projekt.Korisniku se mora omogućiti unošenje informacija o pogledanim epizodama.
 
 Ovaj projekt će se odijeliti na nekoliko modula:
 * korisnički modul
