@@ -101,9 +101,9 @@ U klasi Modosblje:
 * updateosoblje()- ažurira podatke iz datagridviewa u Modosoblje.cs u tablicu osoblje.
 
 U klasi MOdglumci:
-saveglumac()- sprema podatke iz datagridviewa u MOdglumci.cs u tablicu glumci.
-delglumac()- briše podatke iz datagridviewa u MOdglumci.cs iz tablice glumci.
-updateglumci()- ažurira podatke iz datagridviewa u MOdglumci.cs u tablicu glumci.
+* saveglumac()- sprema podatke iz datagridviewa u MOdglumci.cs u tablicu glumci.
+* delglumac()- briše podatke iz datagridviewa u MOdglumci.cs iz tablice glumci.
+* updateglumci()- ažurira podatke iz datagridviewa u MOdglumci.cs u tablicu glumci.
 
 U klasi Glumciklijent:
 * saveglumac()- sprema podatke iz datagridviewa u Glumciklijent.cs u tablicu glumci.
