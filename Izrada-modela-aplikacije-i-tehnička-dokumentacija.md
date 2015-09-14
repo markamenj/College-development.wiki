@@ -51,7 +51,7 @@ Na donjoj slici je opisano kontroliranje informacija spremljenih u aplikaciju:
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Kontrola%20informacija.png)
 Na donjoj slici je opisano korisnikovo ažuriranje pregledanih serija:
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Pregledano.png)
-##4.4 Dijagram klasa
+## Dijagram klasa
 Dijagram klasa prikazuje koncept u kojem se nalazi skup objekta slične strukture, ponašanja i veza, dok klasa označava opis skupa objekata koji dijele iste atribute, operacije odn. metode, veze i semantiku.
 U dijagramu klasa pokazat ćemo koje sve klase koristimo sa svim pripadnim atributima,
 metodama i vezama.
@@ -62,8 +62,10 @@ ERA model je model podataka koji će se koristi u aplikaciji. Na temelju ERA mod
 
 ![](https://github.com/markamenj/College-development/blob/master/Diagrams/Entity%20Relationship%20Diagram1.png)
 
-#Tehnička dokumentacija
-Ovdje ću opisati kako aplikacija radi te kako se ona koristi. Ovo su upute za korisnika i objašnjeni dijelovi aplikacije , kako radi i što sve sadrži, te funkcionalnosti koje podržava.
+##Dijagram komponenti
+U dijagramu komponenti prikazujem datoteke izvornog koda i kako su one međusobno povezane, tj. kako jedna drugu poziva.
+
+![](https://github.com/markamenj/College-development/blob/master/Diagrams/Component%20Diagram1.png)
 
 ###Pojašnjenje važnih metoda u programu
 saveglumac()- sprema podatke iz datagridviewa u Adminglumci.cs u tablicu glumci.
